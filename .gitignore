@@ -1,0 +1,7 @@
+config.json
+/static/js/config.json
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
